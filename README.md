@@ -2,7 +2,7 @@
 
 [![Java](https://img.shields.io/badge/Java-21-orange.svg)](https://openjdk.org/projects/jdk/21/)
 [![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3.4.13-brightgreen.svg)](https://spring.io/projects/spring-boot)
-[![Spring AI](https://img.shields.io/badge/Spring%20AI-1.0.0-M6-blue.svg)](https://spring.io/projects/spring-ai)
+[![Spring AI](https://shields.io)](https://spring.io)
 
 An agentic IT/DevOps ticket triage service built with Java 21, Spring Boot, and Spring AI.
 
