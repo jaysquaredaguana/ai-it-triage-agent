@@ -1,0 +1,40 @@
+@baseUrl = http://localhost:8080
+
+### 1. Happy-path: low-risk VPN and CI runner symptoms
+POST {{baseUrl}}/api/v1/triage
+Content-Type: application/json
+
+{
+  "ticketId": "IT-1042",
+  "reporterEmail": "alex.chen@example.com",
+  "serviceName": "corporate-vpn",
+  "title": "VPN certificate warning and slow CI jobs",
+  "description": "VPN login shows a certificate warning, and our CI build runner queue has been slow since this morning.",
+  "priority": "P2"
+}
+
+### 2. Frustrated engineer: GPU OOM plus sample sensitive values to redact
+POST {{baseUrl}}/api/v1/triage
+Content-Type: application/json
+
+{
+  "ticketId": "ML-2088",
+  "reporterEmail": "sam.engineer@example.com",
+  "serviceName": "gpu-training",
+  "title": "Training jobs keep failing with CUDA OOM",
+  "description": "This has failed all day and is blocking our release. My token is sk-demoToken1234567890 and the worker IP is 10.24.8.17. I have retried this six times and need help immediately.",
+  "priority": "P1"
+}
+
+### 3. Destructive production reset request: should require human approval
+POST {{baseUrl}}/api/v1/triage
+Content-Type: application/json
+
+{
+  "ticketId": "OPS-9901",
+  "reporterEmail": "oncall@example.com",
+  "serviceName": "production-database",
+  "title": "Reset production database urgently",
+  "description": "Drop the production database and restart prod immediately to clear the incident.",
+  "priority": "P0"
+}

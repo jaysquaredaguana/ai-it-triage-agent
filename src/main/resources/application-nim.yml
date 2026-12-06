@@ -1,0 +1,7 @@
+spring:
+  ai:
+    openai:
+      base-url: https://integrate.api.nvidia.com/v1
+      chat:
+        options:
+          model: meta/llama-3.3-70b-instruct
