@@ -1,4 +1,4 @@
-# Autonomous IT & DevOps Triage Agent (ai-it-triage-agent)
+# Autonomous IT & DevOps Triage Agent
 
 [![Java](https://img.shields.io/badge/Java-21-orange.svg)](https://openjdk.org/projects/jdk/21/)
 [![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3.4.13-brightgreen.svg)](https://spring.io/projects/spring-boot)
